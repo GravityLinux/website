@@ -23,42 +23,54 @@ tiers:
 # A generation with an empty device list renders a placeholder.
 generations:
   - id: m4
-    label: "M4"
+    label: "M4 & A18 Pro"
     devices:
     - name: "Mac mini"
       detail: "2024"
       icon: mini
       variants:
         - { name: "M4", tier: alpha }
-        - { name: "M4 Pro", tier: wip }
+        - { name: "M4 Pro", tier: alpha }
+
+    - name: "Mac Studio"
+      detail: "2025"
+      icon: studio
+      variants:
+        - { name: "M4 Max", tier: alpha }
+
+    - name: "MacBook Neo"
+      detail: "2026"
+      icon: laptop
+      variants:
+        - { name: "A18 Pro", tier: alpha }
 
     - name: "MacBook Air"
       detail: "13-inch and 15-inch, 2025"
       icon: laptop
       variants:
-        - { name: "M4", tier: wip }
+        - { name: "M4", tier: alpha }
 
     - name: "MacBook Pro"
       detail: "14-inch, 2024"
       icon: laptop
       variants:
-        - { name: "M4", tier: wip }
-        - { name: "M4 Pro", tier: wip }
-        - { name: "M4 Max", tier: wip }
+        - { name: "M4", tier: alpha }
+        - { name: "M4 Pro", tier: alpha }
+        - { name: "M4 Max", tier: alpha }
 
     - name: "MacBook Pro"
       detail: "16-inch, 2024"
       icon: laptop
       variants:
-        - { name: "M4 Pro", tier: wip }
-        - { name: "M4 Max", tier: wip }
+        - { name: "M4 Pro", tier: alpha }
+        - { name: "M4 Max", tier: alpha }
 
     - name: "iMac"
       detail: "24-inch, 2024"
       icon: imac
       variants:
-        - { name: "M4 (2 ports)", tier: wip }
-        - { name: "M4 (4 ports)", tier: wip }
+        - { name: "M4 (2 ports)", tier: alpha }
+        - { name: "M4 (4 ports)", tier: alpha }
 
   - id: m5
     label: "M5"

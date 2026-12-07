@@ -15,6 +15,8 @@ current as machines move between stages.
 
 ## What's here
 
+- **[How We Keep Your Mac Safe](/docs/installer-safety/)** — how Gravity Linux
+  installs alongside macOS and protects your data and hardware.
 - **[Platform Documentation](/docs/platform-documentation/)** — information
   about the Open OS Ecosystem on Apple Silicon.
 - **[For Developers](/docs/developers/)** — guides for people working on
