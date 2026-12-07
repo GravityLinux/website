@@ -10,22 +10,42 @@
       </p>
     </div>
 
-    <div class="ds-grid">
-      {{- range $ds.devices }}
-      <article class="ds-device">
-        <span class="ds-device-icon">{{ partial "device-icon.html" .icon }}</span>
-        <h3 class="ds-device-name">{{ .name }}</h3>
-        {{- with .detail }}<p class="ds-device-detail">{{ . }}</p>{{ end }}
-        <ul class="ds-variants">
-          {{- range .variants }}
-          {{- $t := index $tiers .tier }}
-          <li class="ds-variant" data-tier="{{ .tier }}">
-            <span class="ds-variant-chip">{{ .name }}</span>
-            <span class="ds-variant-tier">{{ $t.label }}</span>
-          </li>
+    <div class="ds-tabs">
+      {{- range $i, $g := $ds.generations }}
+      <input type="radio" class="ds-tab-input" name="ds-gen" id="ds-gen-{{ $g.id }}" value="{{ $g.id }}"{{ if eq $i 0 }} checked{{ end }}>
+      {{- end }}
+
+      <div class="ds-tab-list" role="group" aria-label="Chip generation">
+        {{- range $ds.generations }}
+        <label class="ds-tab" for="ds-gen-{{ .id }}" data-gen="{{ .id }}">{{ .label }}</label>
+        {{- end }}
+      </div>
+
+      {{- range $ds.generations }}
+      <div class="ds-panel" data-gen="{{ .id }}">
+        {{- if .devices }}
+        <div class="ds-grid">
+          {{- range .devices }}
+          <article class="ds-device">
+            <span class="ds-device-icon">{{ partial "device-icon.html" .icon }}</span>
+            <h3 class="ds-device-name">{{ .name }}</h3>
+            {{- with .detail }}<p class="ds-device-detail">{{ . }}</p>{{ end }}
+            <ul class="ds-variants">
+              {{- range .variants }}
+              {{- $t := index $tiers .tier }}
+              <li class="ds-variant" data-tier="{{ .tier }}">
+                <span class="ds-variant-chip">{{ .name }}</span>
+                <span class="ds-variant-tier">{{ $t.label }}</span>
+              </li>
+              {{- end }}
+            </ul>
+          </article>
           {{- end }}
-        </ul>
-      </article>
+        </div>
+        {{- else }}
+        <p class="ds-empty">No {{ .label }} devices are being tracked yet.</p>
+        {{- end }}
+      </div>
       {{- end }}
     </div>
 

@@ -1026,6 +1026,61 @@ code, pre { font-family: var(--font-mono); }
   opacity: 0.85;
 }
 
+/* Chip generation selector. Radios drive the visible panel, so it works
+   without JavaScript. Keep one rule pair per generation in data/device_support.yaml. */
+.ds-tab-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ds-tab-list {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0 0 1.25rem;
+  padding: 0.25rem;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.ds-tab {
+  padding: 0.4rem 1.1rem;
+  border-radius: 6px;
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  cursor: pointer;
+  user-select: none;
+}
+
+.ds-tab:hover { color: var(--text); }
+
+.ds-panel { display: none; }
+
+.ds-empty {
+  margin: 0;
+  padding: 2rem 1.4rem;
+  text-align: center;
+  color: var(--text-secondary);
+  background: var(--card-bg);
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+}
+
+#ds-gen-m4:checked ~ .ds-panel[data-gen="m4"] { display: block; }
+#ds-gen-m4:checked ~ .ds-tab-list .ds-tab[data-gen="m4"] { background: var(--ds-alpha-bg); color: var(--ds-alpha-fg); }
+#ds-gen-m4:focus-visible ~ .ds-tab-list .ds-tab[data-gen="m4"] { outline: 2px solid currentColor; outline-offset: 2px; }
+
+#ds-gen-m5:checked ~ .ds-panel[data-gen="m5"] { display: block; }
+#ds-gen-m5:checked ~ .ds-tab-list .ds-tab[data-gen="m5"] { background: var(--ds-alpha-bg); color: var(--ds-alpha-fg); }
+#ds-gen-m5:focus-visible ~ .ds-tab-list .ds-tab[data-gen="m5"] { outline: 2px solid currentColor; outline-offset: 2px; }
+
+#ds-gen-m6:checked ~ .ds-panel[data-gen="m6"] { display: block; }
+#ds-gen-m6:checked ~ .ds-tab-list .ds-tab[data-gen="m6"] { background: var(--ds-alpha-bg); color: var(--ds-alpha-fg); }
+#ds-gen-m6:focus-visible ~ .ds-tab-list .ds-tab[data-gen="m6"] { outline: 2px solid currentColor; outline-offset: 2px; }
+
 .ds-legend {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
