@@ -9,16 +9,16 @@ word.
 
 ## Financial Support and Donations
 
-If you would be interested in sponsoring a new Apple device, please reach out
-on Discord. We do not currently have a means of taking donations, but will set
-up a Github Sponsors if there is sufficient interest.
+We have a [Github Sponsors](https://github.com/sponsors/ADevWithAnIdea). If you
+have any specific questions or concerns, or there are logistical issues with
+payment, please reach out on Discord!
 
 ## Use Gravity and Spread the Word
 
 Using Gravity Linux is itself useful. Install it on your hardware, report bugs,
 tell us what works and what does not, and help us understand which machines and
 configurations need attention. Good bug reports with clear reproduction steps,
-logs, and hardware informationcan save us a significant amount of time.
+logs, and hardware information can save us a significant amount of time.
 
 You can also help by talking about Gravity, sharing the project with people who
 may be interested, writing about your experience, and pointing potential

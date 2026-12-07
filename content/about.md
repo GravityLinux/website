@@ -45,20 +45,14 @@ Apple to fix something about the platform for us. For both of these cases, the
 answer is "We don't know when X device will be supported."
 
 Currently, as of September 2026, our team owns a MacBook Neo (no fingerprint
-reader), M5 MacBook Air, and M4 Mac Mini. If you want Gravity Linux support for
-a device not on this list, the most impactful thing you could do is reach out
-and sponsor a device we don't yet have, or (if you are a developer) to
-[add support for it yourself](/contributors/).
+reader), 13in M4 MacBook Air, 13in M5 MacBook Air, M4 Mac Mini, and M5 Pro Mac
+Mini. If you want Gravity Linux support for a device not on this list, the most
+impactful thing you could do is reach out and [sponsor a
+device](https://github.com/sponsors/ADevWithAnIdea) we don't yet have, or (if
+you are a developer) to [add support for it yourself](/contributors/).
 
-As of macOS 27.0 Beta 5, there are issues with the M5 Pro and Max devices. In
-brief, they are misconfigured out of the box and we are unable to start
-secondary CPU cores. We have no choice but to wait for Apple to fix this
-problem. It has been reported to them and they are aware of its existance. This
-is also going to hold back M5 support because, for maintainability reasons, we
-want to keep the whole M5 line on the same firmware version.
-
-No member of our team owns the M6, so we cannot reasonably give an
-approximation of when it may be ready.
+No member of our team owns any M5 class MacBook Pro or any M6 device, so we
+cannot reasonably give an approximation of when it may be ready.
 
 For all devices that our team owns, that do not have blocking issues, you can
 assume we are making progress and can follow our blog posts and/or Discord
@@ -69,11 +63,10 @@ the code in your hands as fast as possible.
 ### What's Apple's stance on all of this?
 
 Apple went out of their way to allow the booting of alternative operating
-systems on Apple Silicon ([as documented by Asahi
-Linux](https://asahilinux.org/docs/platform/security/#per-container-security-policies)). We know that some Apple engineers are
-supportive of projects of this sort. Our goal is to ensure we never become the
-subjects of Apple's ire by treating their copyright with a wide bearth and
-adopting well understood, defensible, and transparent reverse engineering
-processes and procedures.
+systems on Apple Silicon. We know that some Apple engineers are supportive of
+projects of this sort. Our goal is to ensure we never become the subjects of
+Apple's ire by treating their copyright with a wide bearth and adopting well
+understood, defensible, and transparent reverse engineering processes and
+procedures.
 
 [Join the Discord &rarr;](https://discord.gg/jcmqxjZzyR)
