@@ -19,31 +19,121 @@ tiers:
     label: "Stable"
     note: "Supported for general use."
 
-devices:
-  - name: "Mac mini"
-    detail: "2024"
-    icon: mini
-    variants:
-      - { name: "M4", tier: alpha }
-      - { name: "M4 Pro", tier: wip }
+# Devices are grouped by chip generation; the front page shows a selector.
+# A generation with an empty device list renders a placeholder.
+generations:
+  - id: m4
+    label: "M4"
+    devices:
+    - name: "Mac mini"
+      detail: "2024"
+      icon: mini
+      variants:
+        - { name: "M4", tier: alpha }
+        - { name: "M4 Pro", tier: wip }
 
-  - name: "MacBook Air"
-    detail: "13-inch and 15-inch, 2025"
-    icon: laptop
-    variants:
-      - { name: "M4", tier: wip }
+    - name: "MacBook Air"
+      detail: "13-inch and 15-inch, 2025"
+      icon: laptop
+      variants:
+        - { name: "M4", tier: wip }
 
-  - name: "MacBook Pro"
-    detail: "14-inch, 2024"
-    icon: laptop
-    variants:
-      - { name: "M4", tier: wip }
-      - { name: "M4 Pro", tier: wip }
-      - { name: "M4 Max", tier: wip }
+    - name: "MacBook Pro"
+      detail: "14-inch, 2024"
+      icon: laptop
+      variants:
+        - { name: "M4", tier: wip }
+        - { name: "M4 Pro", tier: wip }
+        - { name: "M4 Max", tier: wip }
 
-  - name: "MacBook Pro"
-    detail: "16-inch, 2024"
-    icon: laptop
-    variants:
-      - { name: "M4 Pro", tier: wip }
-      - { name: "M4 Max", tier: wip }
+    - name: "MacBook Pro"
+      detail: "16-inch, 2024"
+      icon: laptop
+      variants:
+        - { name: "M4 Pro", tier: wip }
+        - { name: "M4 Max", tier: wip }
+
+    - name: "iMac"
+      detail: "24-inch, 2024"
+      icon: imac
+      variants:
+        - { name: "M4 (2 ports)", tier: wip }
+        - { name: "M4 (4 ports)", tier: wip }
+
+  - id: m5
+    label: "M5"
+    devices:
+    - name: "Mac mini"
+      detail: "2026"
+      icon: mini
+      variants:
+        - { name: "M5 Pro", tier: wip }
+
+    - name: "Mac Studio"
+      detail: "2026"
+      icon: studio
+      variants:
+        - { name: "M5 Max", tier: wip }
+        - { name: "M5 Ultra", tier: wip }
+
+    - name: "MacBook Air"
+      detail: "13-inch and 15-inch, 2026"
+      icon: laptop
+      variants:
+        - { name: "M5", tier: wip }
+
+    - name: "MacBook Pro"
+      detail: "14-inch, 2025"
+      icon: laptop
+      variants:
+        - { name: "M5", tier: wip }
+
+    - name: "MacBook Pro"
+      detail: "14-inch, 2026"
+      icon: laptop
+      variants:
+        - { name: "M5 Pro", tier: wip }
+        - { name: "M5 Max", tier: wip }
+
+    - name: "MacBook Pro"
+      detail: "16-inch, 2026"
+      icon: laptop
+      variants:
+        - { name: "M5 Pro", tier: wip }
+        - { name: "M5 Max", tier: wip }
+
+    - name: "MacBook Pro (PROLED)"
+      detail: "14-inch, touchscreen OLED, 2026"
+      icon: laptop
+      variants:
+        - { name: "M5 Pro", tier: wip }
+        - { name: "M5 Max", tier: wip }
+
+    - name: "MacBook Pro (PROLED)"
+      detail: "16-inch, touchscreen OLED, 2026"
+      icon: laptop
+      variants:
+        - { name: "M5 Pro", tier: wip }
+        - { name: "M5 Max", tier: wip }
+
+  - id: m6
+    label: "M6"
+    devices:
+    - name: "Mac mini"
+      detail: "2026"
+      icon: mini
+      variants:
+        - { name: "M6", tier: wip }
+
+    - name: "MacBook Pro"
+      detail: "14-inch, 2026"
+      icon: laptop
+      variants:
+        - { name: "M6", tier: wip }
+
+    - name: "iMac"
+      detail: "24-inch, 2026"
+      icon: imac
+      variants:
+        - { name: "M6 (2 ports)", tier: wip }
+        - { name: "M6 (4 ports)", tier: wip }
