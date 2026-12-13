@@ -65,7 +65,7 @@ the code in your hands as fast as possible.
 Apple went out of their way to allow the booting of alternative operating
 systems on Apple Silicon. We know that some Apple engineers are supportive of
 projects of this sort. Our goal is to ensure we never become the subjects of
-Apple's ire by treating their copyright with a wide bearth and adopting well
+Apple's ire by treating their copyright with a wide berth and adopting well
 understood, defensible, and transparent reverse engineering processes and
 procedures.
 
