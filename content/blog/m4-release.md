@@ -1,6 +1,6 @@
 ---
-title: "Linux For All M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Gravity Linux Release/Progress Update"
-date: 2026-12-06
+title: "Support for M4 Class Macs with Vulkan 1.4; Significant M5 Progress; Release/Progress Update"
+date: 2026-12-13
 draft: false
 summary: "Alpha release for all M4-class Macs and MacBook Neo with Vulkan 1.4 AAA gaming, beatdropd audio, a new Swift GUI installer, and M5 progress."
 ---
@@ -34,7 +34,7 @@ curl -fsSL https://install.gravitylinux.org | sh
 
 ### Known Limitations
 
-- The fingerprint reader does not work (WIP, making good progress here, it already work on M5 Air).
+- The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air).
 - On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard).
 - USB and PCIe tunneling only works on base M4 (Thunderbolt 4 and display out works on all devices)
 - HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate this problem.
