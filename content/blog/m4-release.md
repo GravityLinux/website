@@ -36,7 +36,7 @@ curl -fsSL https://install.gravitylinux.org | sh
 
 - The fingerprint reader does not work (WIP, making good progress here, it already works on M5 Air).
 - On the MacBook Neo, the 6GHz wifi band can be flaky. Also, the webcam has more noise than usual (we know the solution but implementing it is hard).
-- USB and PCIe tunneling only works on base M4 (Thunderbolt 4 and display out works on all devices)
+- Some Thunderbolt 4 features like USB and PCIe tunneling only work on base M4 (Display out works on all devices).
 - HDR can be unreliable. We are working on a refactor of the DCP driver that should allieviate this problem.
 - Power consumption is slightly higher than macOS currently.
 
