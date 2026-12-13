@@ -10,6 +10,7 @@ progress:
 
 - Support for all M4 class devices and MacBook Neo with multiple desktop environments
 - Vulkan 1.4 with AAA gaming support
+- Support for external monitors over USB-C
 - Completely overhauled audio stack
 - New GUI installer
 - M5 RE is complete with imminent Alpha support for M5 Macbook Air
