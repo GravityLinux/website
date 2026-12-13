@@ -65,8 +65,7 @@ they have undergone sufficient community testing, this flag will be removed.
 This is the result of extensive work, notably, adding support for Vulkan 1.4
 and D3D12 to our GPU driver. In our testing, we found that most modern AAA
 games run with more than acceptable speeds. For example, Elden Ring
-consistently runs around 40-45fps at 1080p on the 13in M4 Air (which, as a
-reminder, is a passively cooled iGPU in a $1000 laptop).
+consistently runs around 40-45fps at 1080p on the M4 Mac mini.
 
 ![Elden Ring running at 1080p on an M4 MacBook Air under Gravity Linux](/images/elden-ring.png)
 
