@@ -20,6 +20,12 @@ With the Mac turned off, hold down the power button for ten seconds to see start
 
 No. Right now, Gravity only supports dual-booting with macOS.
 
+## How do I switch back to macOS booting by default?
+
+Go into the startup options screen, select "Options", and provide your (macOS) password to get into the recovery environment. From there, select the Apple icon in the menu bar and then Startup Disk, and pick your macOS entry (usually "Macintosh HD"). It will boot into macOS and will now do so by default.
+
+You can still boot into Gravity on demand using the startup options menu, and if you want to switch back to booting Gravity by default, repeat the process above but select Gravity in the Startup Disk menu.
+
 ## How do I install Steam?
 
 Gravity ships a customized Steam that already has binary translation (from x86 to Apple Silicon) configured; you can install it with:
