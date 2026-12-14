@@ -34,6 +34,10 @@ Once it has installed, launch it and give it some time to download and configure
 
 We do not support Touch ID yet; we have to be very careful implementing support for it as it's one of the few elements we have to share with macOS. Testing and work is ongoing but there is no target date.
 
+## Will Gravity ever support M1 - M3 Apple devices?
+
+Never say never, but we are currently focusing on M4 and later as other projects already exist that handle M1 - M3, and focusing on more modern generations reduces the amount of hardware we need to test for each release.
+
 ## When will you support my hardware?
 
 When we can. Testing on real hardware takes time and actually having the hardware; if you want to speed things up, consider donating to our [GitHub Sponsors](https://github.com/sponsors/ADevWithAnIdea) - or, if you have a device you would like to donate to us, please contact us on [Discord](https://discord.gg/jcmqxjZzyR).
