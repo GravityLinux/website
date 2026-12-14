@@ -1,0 +1,39 @@
+---
+title: "FAQs"
+subtitle: "Frequently Asked Questions"
+weight: 3
+---
+
+## My installer finished, but how do I boot Gravity?
+
+Follow the installer's last instructions - turn the machine entirely off, wait 20 seconds, and then press and hold the power button (which is the same as the Touch ID button if you have it) for 10 seconds. You should see the screen go from "Continue holding for startup options..." to "Loading startup options...", and then finally go to the actual startup options screen.
+
+Once you are in the startup options screen, select the Gravity option and then select Continue.
+
+If you don't see Gravity, go back to macOS (it is probably called "Macintosh HD") and re-run the installer.
+
+## How do I get back to macOS?
+
+With the Mac turned off, hold down the power button for ten seconds to see startup options (as you did during installation), and then select macOS (likely called "Macintosh HD") from there.
+
+## Can I remove macOS entirely?
+
+No. Right now, Gravity only supports dual-booting with macOS.
+
+## How do I install Steam?
+
+Gravity ships a customized Steam that already has binary translation (from x86 to Apple Silicon) configured; you can install it with:
+
+```
+sudo dnf install -y steam
+```
+
+Once it has installed, launch it and give it some time to download and configure the Steam client. Binary translation isn't perfect; many games will run but some may not.
+
+## How do I set up Touch ID under Gravity?
+
+We do not support Touch ID yet; we have to be very careful implementing support for it as it's one of the few elements we have to share with macOS. Testing and work is ongoing but there is no target date.
+
+## When will you support my hardware?
+
+When we can. Testing on real hardware takes time and actually having the hardware; if you want to speed things up, consider donating to our [GitHub Sponsors](https://github.com/sponsors/ADevWithAnIdea) - or, if you have a device you would like to donate to us, please contact us on [Discord](https://discord.gg/jcmqxjZzyR).

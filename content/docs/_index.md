@@ -15,6 +15,7 @@ current as machines move between stages.
 
 ## What's here
 
+- **[Frequently Asked Questions](/docs/faqs/)** - quick answers to some common questions
 - **[How We Keep Your Mac Safe](/docs/installer-safety/)** — how Gravity Linux
   installs alongside macOS and protects your data and hardware.
 - **[Platform Documentation](/docs/platform-documentation/)** — information
