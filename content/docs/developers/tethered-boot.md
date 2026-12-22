@@ -36,7 +36,7 @@ macOS and then install Gravity Bootloader as the boot object in this install.
    make -j$(getconf _NPROCESSORS_ONLN)
    ```
 
-   The file you're going to install is `build/m1n1.bin`
+   The file you're going to install is `build/graviton.bin` (or `build/graviton.macho` on M4+)
 
 1. **Create a new macOS container.** This is a two step process where you shrink
    the running macOS container to create some free space, and then stick the
@@ -168,7 +168,7 @@ macOS and then install Gravity Bootloader as the boot object in this install.
    ```
    kmutil configure-boot \
         -v /Volumes/YOUR VOLUME HERE \
-        -c /Volumes/PATH TO YOUR m1n1.bin OBJECT HERE \
+        -c /Volumes/PATH TO YOUR graviton.bin OBJECT HERE \
         --raw \
         --entry-point 2048 \
         --lowest-virtual-address 0
@@ -192,7 +192,7 @@ From there you can run (after installing `serial` and `construct` python
 packages):
 
 ```
-M1N1DEVICE=/dev/cu.usbmodemSERIALNUMBER python3 proxyclient/tools/shell.py
+GRAVITON_DEVICE=/dev/cu.usbmodemSERIALNUMBER python3 proxyclient/tools/shell.py
 ``` 
 
 If you get a Python shell, CONGRATULATIONS, IT WORKS! You've just taken your
