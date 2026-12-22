@@ -84,10 +84,10 @@ https://github.com/GravityLinux/bootloader/pull/9
 and SMP is known to be flaky. This text will be removed when the PRs are
 merged.
 
-Before you start, set your `M1N1DEVICE` to the correct device:
+Before you start, set your `GRAVITON_DEVICE` to the correct device:
 
 ```
-export M1N1DEVICE=/dev/cu.usbmodemSERIALNUMBERHERE
+export GRAVITON_DEVICE=/dev/cu.usbmodemSERIALNUMBERHERE
 ```
 
 0. Reboot the device
@@ -108,7 +108,7 @@ instead of macvdmtool.
 1. Chainload the current hypervisor build
 
 ```
-python3 proxyclient/tools/chainload.py build/m1n1.bin
+python3 proxyclient/tools/chainload.py build/graviton.bin
 ```
 
 2. (Optional) Write a trace script for the component you're trying to RE
